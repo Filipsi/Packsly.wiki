@@ -44,9 +44,11 @@ These fields specify modpack properties.
 | ------------- |--------------| ------------------------------------------------------------------|-----------------|
 | revision      | String       | Modpack version, forces clients to update when changed            | Value change    |   
 | icon          | String / Url | Modpack icon, can be relative or absolute url to ```*.png``` file | Value change    | 
-| minecraft     | String       | Version of Minecraft that MultiMC should use                      | Value change    |
+| minecraft     | String       | Version of Minecraft that MultiMC should use                      | Installation    |
 | forge         | String       | Version of Forge that MultiMC should use                          | Value change    |
 | mods          | JSON Array   | Mods distributed in the modpack                                   | Revision change |
+
+These fields might change, especially update strategy when I will have some time to do refactoring.
 
 ### Mods entries fields
 Field ```mods``` is part of modpack metadata that specifies what mods are distributed with modpack. This filed is JSON Array that contains JSON Objects. This is mod entry object structure:
