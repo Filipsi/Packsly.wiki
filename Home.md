@@ -4,6 +4,9 @@ Packsly is command-line tool that can install [MultiMC](https://github.com/Multi
 
 Learn how to [Install modpack](https://github.com/Filipsi/Packsly/wiki/Installing-modpack) or [Setup modpack hosting](https://github.com/Filipsi/Packsly/wiki/Setting-up-modpack-hosting)!
 
+## How to use Packsly?
+Check out [Install modpack](https://github.com/Filipsi/Packsly/wiki/Installing-modpack) page or run Packsly with ```-help``` argument-
+
 ## How updating works?
 Updating is fully automatic using MultiMC pre-launch commands. When you start modpack installed using Packsly, these tasks are performed in listed order:
 
