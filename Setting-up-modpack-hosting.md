@@ -60,7 +60,7 @@ Field ```mods``` is part of modpack metadata that specifies what mods are distri
 | config        | JSON Array   | false       | Download url for configuration files associated with mod             |          
 
 ### Mods entries config field
-Field ```config``` is optional part of ```mods``` entries This filed is JSON Array that contains Strings. These strings are absolute URLs for downloading configuration files.
+Field ```config``` is optional part of ```mods``` entries This filed is JSON Array that contains Strings. These strings are absolute URLs for downloading configuration files. The url has to contain 'config' in it's path and everything after this keyworld will be considered as installation path, example: file from url ```https://dl.dropboxusercontent.com/u/<id>/config/opencomputers/settings.conf``` will be downloaded to ```config/opencomputers``` directory at client.
 ```json
 "config": [
   "https://dl.dropboxusercontent.com/u/<id>/config/InvTweaks.cfg",
