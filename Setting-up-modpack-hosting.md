@@ -55,9 +55,9 @@ Field ```mods``` is part of modpack metadata that specifies what mods are distri
 
 | Field         | Value type   | Is required | Description                                                          |   
 | ------------- |--------------| ------------| ---------------------------------------------------------------------|
-| url           | String / Url | true        | Download url for mod                                                 |  
+| url           | String / Url | true        | Absolute url for download (relative path soon)                       |          
 | file          | String       | true        | Client filename with ```*.jar``` extension; Filename after download  |
-| config        | JSON Array   | false       | Download url for configuration files associated with mod             |          
+| config        | JSON Array   | false       | Download urls for associated configuration files                     |          
 
 ### Mods entries config field
 Field ```config``` is optional part of ```mods``` entries This filed is JSON Array that contains Strings. These strings are absolute URLs for downloading configuration files. The url has to contain 'config' in it's path and everything after this keyworld will be considered as installation path, example: file from url ```https://dl.dropboxusercontent.com/u/<id>/config/opencomputers/settings.conf``` will be downloaded to ```config/opencomputers``` directory at client.
